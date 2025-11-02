@@ -1,0 +1,41 @@
+:root {
+  --background: #0b1120;
+  --surface: #111c33;
+  --surface-variant: #162340;
+  --surface-lighter: #1e2f56;
+  --surface-highlight: #1a2745;
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.25);
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5f5;
+  --accent: #60a5fa;
+  --accent-strong: #8b5cf6;
+  --accent-warn: #f97316;
+  --success: #34d399;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--text-primary);
+  background: radial-gradient(circle at top right, #1f2939 0%, #090e1a 55%, #040712 100%);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
